@@ -1,30 +1,16 @@
 # 🧠 AI Agent Skills Collection
 
-A curated collection of reusable, ready-to-use skills designed to enhance the capabilities of AI assistants, chatbots, and intelligent agents.
+A collection of downloadable ZIP archives containing ready-to-use AI skills, custom instructions (`SKILL.md`), and workflows for ChatGPT and other compatible AI assistants.
 
-Each skill provides structured instructions, specialized workflows, domain-specific knowledge, and best practices to help AI assistants perform tasks more effectively, accurately, and consistently.
+## 📦 Available Skills
 
-## ✨ Features
+| Skill Package | Description | Download |
+|---|---|---|
+| `smart-file-creator.zip` | Smart file creation workflows (`smart-file-creator/SKILL.md`) | [Download](smart-file-creator.zip) |
 
-- Ready-to-use skill packages
-- Structured instructions and reusable workflows
-- Specialized, task-oriented AI capabilities
-- Easy integration with supported AI platforms
-- Customizable and extensible Markdown-based instructions
-- Downloadable ZIP archives
+*(Larger packages exceeding 25 MB are hosted in the **[Releases](../../releases)** section.)*
 
-## 📦 Download Skills
-
-Skill packages are available in the **[Releases](../../releases)** section of this repository.
-
-1. Navigate to the **Releases** section.
-2. Select the latest release or your preferred version.
-3. Download the desired ZIP package from the **Assets** section.
-4. Extract the archive if required by your AI platform.
-
-## 📂 Skill Structure
-
-A typical skill package may contain the following components:
+## 📁 Package Structure
 
 | File or directory | Purpose |
 |---|---|
@@ -38,25 +24,17 @@ The exact structure may vary depending on the skill and its intended purpose.
 ## 🚀 Getting Started
 
 ### Method 1 — Native Skill Installation
-
-If your AI platform supports custom skills, import the skill package using its built-in installation mechanism.
-
-Preserve the original directory structure and follow any setup instructions included in the package.
+If your AI platform supports custom skills, import the skill package using its built-in installation mechanism. Preserve the original directory structure and follow any setup instructions included in the package.
 
 ### Method 2 — Direct Chat Upload
-
 For quick, conversation-specific use:
-
 1. Extract the downloaded ZIP archive.
 2. Upload `SKILL.md` and any required supporting files to your AI assistant.
 3. Use a prompt such as:
-
 > Read the provided skill instructions and supporting files. Apply the defined workflows, guidelines, and best practices when performing relevant tasks in this conversation.
 
 ### Method 3 — Persistent AI Configuration
-
 For repeated use, integrate the skill into a persistent AI workspace, project, custom assistant, or agent:
-
 1. Add the main skill instructions to the assistant's configuration.
 2. Upload the required reference files and supporting resources.
 3. Configure any necessary tools or permissions.
@@ -83,9 +61,7 @@ Always review the `SKILL.md` file before making changes or executing included sc
 
 ## 🤝 Contributions
 
-Contributions, suggestions, and improvements are welcome.
-
-Feel free to open an issue or submit a pull request to suggest new skills, report problems, or improve existing packages.
+Contributions, suggestions, and improvements are welcome. Feel free to open an issue or submit a pull request to suggest new skills, report problems, or improve existing packages.
 
 ## ⭐ Support the Project
 
